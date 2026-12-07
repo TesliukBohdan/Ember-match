@@ -1,4 +1,4 @@
-Ember-match# Ember Match
+Ember Match
 
 Невелика браузерна гра в жанрі match-3 з roguelike-циклом, зроблена в межах курсу «Розробка ігрових додатків».
 
