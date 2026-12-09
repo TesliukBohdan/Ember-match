@@ -5,7 +5,7 @@ Ember Match
 - Гра: https://tesliukbohdan.github.io/Ember-match/
 - Репозиторій: https://github.com/TesliukBohdan/Ember-match
 - Автор: Богдан Теслюк
-
+* Трейлер гри (61 с): [Ember_Match_trailer.mp4](./Ember_Match_trailer.mp4)
 ## Суть ігрового циклу
 
 Забіг складається з трьох боїв проти ворогів (Тінь — 30 HP, Цербер — 55 HP, Аїд — 90 HP) на полі `7x7` з 5 кольорами куль:
